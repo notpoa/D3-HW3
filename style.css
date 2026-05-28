@@ -1,0 +1,39 @@
+body {
+    font-family: "Source Sans 3", sans-serif;
+    text-align: center;
+    background-color: #f4efe9;
+}
+
+h1 {
+    color: #4b2e2e;
+}
+
+p {
+    color: #5c4033;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    background-color: #6f4e37;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5a3d2b;
+}
+
+.axis path,
+.axis line {
+    stroke: #4b2e2e;
+}
+
+.axis text {
+    fill: #4b2e2e;
+}
+
+.bar {
+    fill: #8b5e3c;
+}
